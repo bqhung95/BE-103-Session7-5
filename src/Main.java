@@ -25,5 +25,7 @@ public class Main {
             b[i].displayInfo();
         }
         System.out.println("----------------------------------------------------");
+
+        sc.close();
     }
 }
